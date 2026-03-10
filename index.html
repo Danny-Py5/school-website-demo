@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>School Landing Page</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+      }
+      header {
+        background: #004080;
+        color: #fff;
+        padding: 20px;
+        text-align: center;
+      }
+      nav ul {
+        list-style: none;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+      }
+      nav ul li {
+        margin: 0 15px;
+      }
+      nav ul li a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      /* Hero Section with Background Image */
+      .hero {
+        background: url("https://images.unsplash.com/photo-1509062522246-3755977927d7")
+          no-repeat center center/cover;
+        color: #fff;
+        text-align: center;
+        padding: 100px 20px;
+      }
+      .hero h1 {
+        font-size: 3em;
+        margin-bottom: 10px;
+      }
+      .hero button {
+        background: #ffcc00;
+        border: none;
+        padding: 15px 30px;
+        font-size: 1em;
+        cursor: pointer;
+        border-radius: 5px;
+      }
+
+      .section {
+        padding: 60px 20px;
+        text-align: center;
+      }
+      .section h2 {
+        color: #004080;
+        margin-bottom: 20px;
+      }
+      .grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+      }
+      .card {
+        background: #f9f9f9;
+        padding: 20px;
+        border-radius: 8px;
+        width: 250px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+      .card img {
+        width: 60px;
+        margin-bottom: 10px;
+      }
+
+      .history-section {
+        background: #f0f8ff; /* light blue background */
+        padding: 60px 20px;
+        text-align: center;
+      }
+
+      .history-section h2 {
+        color: #004080;
+        font-size: 2.5em;
+        margin-bottom: 30px;
+        position: relative;
+      }
+
+      .history-section h2::after {
+        content: "";
+        display: block;
+        width: 80px;
+        height: 4px;
+        background: #ffcc00;
+        margin: 10px auto 0;
+        border-radius: 2px;
+      }
+
+      .history-content {
+        max-width: 900px;
+        margin: 0 auto;
+        text-align: justify;
+        font-size: 1.1em;
+        line-height: 1.8;
+        color: #333;
+      }
+
+      .history-content p {
+        margin-bottom: 20px;
+      }
+
+      .gallery-section {
+        background: #fff;
+        padding: 60px 20px;
+        text-align: center;
+      }
+
+      .gallery-section h2 {
+        color: #004080;
+        font-size: 2.5em;
+        margin-bottom: 40px;
+        position: relative;
+      }
+
+      .gallery-section h2::after {
+        content: "";
+        display: block;
+        width: 80px;
+        height: 4px;
+        background: #ffcc00;
+        margin: 10px auto 0;
+        border-radius: 2px;
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .gallery-item {
+        overflow: hidden;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+      }
+
+      .gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.4s ease;
+      }
+
+      .gallery-item:hover {
+        transform: scale(1.05);
+      }
+
+      .gallery-item:hover img {
+        transform: scale(1.1);
+      }
+
+      footer {
+        background: #004080;
+        color: #fff;
+        text-align: center;
+        padding: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Bright Future Academy</h1>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Welcome to Bright Future Academy</h1>
+      <p>Empowering students with knowledge, creativity, and leadership.</p>
+      <button>Enroll Now</button>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About Us</h2>
+      <p>
+        Bright Future Academy is dedicated to nurturing excellence in academics,
+        sports, and character development.
+      </p>
+    </section>
+
+    <section id="programs" class="section">
+      <h2>Our Programs</h2>
+      <div class="grid">
+        <div class="card">
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/201/201818.png"
+            alt="Science Icon"
+          />
+          <h3>Science</h3>
+          <p>Hands-on labs and innovation.</p>
+        </div>
+        <div class="card">
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/201/201824.png"
+            alt="Arts Icon"
+          />
+          <h3>Arts</h3>
+          <p>Creative expression and culture.</p>
+        </div>
+        <div class="card">
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/201/201833.png"
+            alt="Sports Icon"
+          />
+          <h3>Sports</h3>
+          <p>Teamwork and fitness training.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="facilities" class="section">
+      <h2>Facilities</h2>
+      <div class="grid">
+        <div class="card">
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/201/201819.png"
+            alt="Library Icon"
+          />
+          <h3>Library</h3>
+          <p>Extensive resources for learning.</p>
+        </div>
+        <div class="card">
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/201/201820.png"
+            alt="Computer Lab Icon"
+          />
+          <h3>Computer Lab</h3>
+          <p>Modern technology for students.</p>
+        </div>
+        <div class="card">
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/201/201821.png"
+            alt="Playground Icon"
+          />
+          <h3>Playground</h3>
+          <p>Safe and fun environment.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery-section">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1588072432836-e10032774350"
+            alt="Classroom"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1"
+            alt="Library"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1509062522246-3755977927d7"
+            alt="Campus"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1596495577886-d920f1fb7238"
+            alt="Computer Lab"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c"
+            alt="Sports Ground"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1"
+            alt="Students"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section id="history" class="history-section">
+      <h2>Our History</h2>
+      <div class="history-content">
+        <p>
+          Bright Future Academy was established in 1995 with a vision to provide
+          quality education to children in our community. What began as a modest
+          institution with only a handful of classrooms and fifty eager students
+          has grown into a thriving center of learning recognized across the
+          region.
+        </p>
+        <p>
+          In the early years, our focus was on building strong foundations in
+          literacy and numeracy. By 2005, we had expanded our curriculum to
+          include science laboratories, arts programs, and extracurricular
+          activities that nurtured creativity and innovation. This decade marked
+          a turning point, as our graduates began to excel in national
+          examinations and gain admission into prestigious universities.
+        </p>
+        <p>
+          The 2010s brought modernization. We invested in digital classrooms, a
+          state-of-the-art computer lab, and a library stocked with thousands of
+          volumes. Our commitment to holistic education meant that sports,
+          leadership training, and community service became integral parts of
+          student life. By 2020, Bright Future Academy had become a beacon of
+          excellence, producing leaders in diverse fields.
+        </p>
+        <p>
+          Today, with over 2,000 students, dedicated faculty, and a global
+          alumni network, we continue to uphold our founding mission: to
+          inspire, empower, and prepare future generations for success in an
+          ever-changing world. Our history is not just a record of growth, but a
+          testament to resilience, vision, and the unwavering belief that
+          education transforms lives.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact Us</h2>
+      <p>Email: info@brightfutureacademy.com</p>
+      <p>Phone: +234 800 123 4567</p>
+      <p>Address: Isheri, Ogun State, Nigeria</p>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Bright Future Academy | Follow us on social media</p>
+    </footer>
+  </body>
+</html>
